@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자금조달계획서 기입 가이드 (A4)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --form-border: #000;
+            --highlight-bg: #f8fafc;
+            --input-text: #059669; /* 기입할 숫자는 초록색으로 표시 */
+        }
+        * { box-sizing: border-box; -webkit-print-color-adjust: exact; }
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        /* A4 사이즈 설정 */
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 15mm;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        @media print {
+            body { background: none; padding: 0; }
+            .a4-page { box-shadow: none; width: 210mm; height: 297mm; margin: 0; padding: 10mm; }
+            .no-print { display: none; }
+        }
+
+        .header {
+            text-align: center;
+            border: 2px solid var(--form-border);
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 22px; margin: 0; letter-spacing: -0.5px; }
+
+        .notice {
+            font-size: 11px;
+            color: #444;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+            table-layout: fixed;
+        }
+        th, td {
+            border: 1px solid var(--form-border);
+            padding: 8px 10px;
+            font-size: 13px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f5f9;
+            width: 180px;
+            font-weight: 700;
+        }
+        .sub-th {
+            background-color: #f8fafc;
+            font-weight: normal;
+            width: 140px;
+            padding-left: 20px;
+        }
+        
+        .fill-data {
+            color: var(--input-text);
+            font-weight: 700;
+            font-size: 15px;
+        }
+        .unit { font-size: 12px; color: #666; font-weight: normal; margin-left: 5px; }
+        
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            background: #334155;
+            color: white;
+            padding: 5px 10px;
+            margin-top: 15px;
+        }
+
+        .check-box {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            border: 1px solid #000;
+            margin-right: 5px;
+            vertical-align: middle;
+            text-align: center;
+            line-height: 12px;
+            font-weight: bold;
+        }
+        .checked { background: #000; color: #fff; }
+
+        .desc-box {
+            font-size: 11px;
+            color: #64748b;
+            margin-top: 4px;
+        }
+
+        .footer-info {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px dashed #ccc;
+            font-size: 12px;
+        }
+        .badge {
+            background: #deff9a;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="a4-page">
+    <div class="header">
+        <h1>주택취득자금 조달 및 입주계획서 기입 가이드</h1>
+        <div style="font-size: 12px; margin-top: 5px;">의왕시청역 SK VIEW IPARK | 전용 51㎡ 예비 21번</div>
+    </div>
+
+    <p class="notice">
+        ※ 본 가이드는 투기과열지구(의왕시) 계약 시 제출하는 자금조달계획서의 <strong>정부 서식 빈칸을 채우기 위한 참조용</strong>입니다.<br>
+        ※ 초록색으로 표시된 수치를 해당 항목에 그대로 기입하시기 바랍니다.
+    </p>
+
+    <div class="section-title">1. 자금조달계획 - 자기자금 (가)</div>
+    <table>
+        <tr>
+            <th>금융기관 예금액</th>
+            <td class="fill-data">169,000,000 <span class="unit">원</span>
+                <div class="desc-box">현재 잔액 2,500만 + 입주 전 저축 목표액 1억 4,400만 합산</div>
+            </td>
+        </tr>
+        <tr>
+            <th>주식·채권 매각대금</th>
+            <td class="fill-data">0 <span class="unit">원</span></td>
+        </tr>
+        <tr>
+            <th>증여·상속</th>
+            <td class="fill-data">150,000,000 <span class="unit">원</span>
+                <div class="desc-box">직계존속으로부터 증여 (혼인 증여 비과세 공제 활용)</div>
+            </td>
+        </tr>
+        <tr>
+            <th>현금 등 그 밖의 자금</th>
+            <td class="fill-data">0 <span class="unit">원</span></td>
+        </tr>
+        <tr>
+            <th>부동산 처분대금 등</th>
+            <td class="fill-data">0 <span class="unit">원</span></td>
+        </tr>
+        <tr style="background:#ecfdf5">
+            <th>자기자금 소계 (가)</th>
+            <td class="fill-data">319,000,000 <span class="unit">원</span></td>
+        </tr>
+    </table>
+
+    <div class="section-title">2. 자금조달계획 - 차입금 등 (나)</div>
+    <table>
+        <tr>
+            <th>금융기관 대출액 합계</th>
+            <td class="fill-data">213,400,000 <span class="unit">원</span>
+                <div class="desc-box">신용대출 1,700만 + 잔금대출(주택담보대출) 예정액 합계</div>
+            </td>
+        </tr>
+        <tr>
+            <td class="sub-th">주택담보대출</td>
+            <td><div class="check-box checked">V</div> 해당있음 <div class="check-box"></div> 해당없음</td>
+        </tr>
+        <tr>
+            <th>임대보증금</th>
+            <td class="fill-data">0 <span class="unit">원</span></td>
+        </tr>
+        <tr>
+            <th>그 밖의 차입금</th>
+            <td class="fill-data">100,000,000 <span class="unit">원</span>
+                <div class="desc-box">직계존속(부모님) 차용 (이자율 4.6% 차용증 작성)</div>
+            </td>
+        </tr>
+        <tr style="background:#ecfdf5">
+            <th>차입금등 소계 (나)</th>
+            <td class="fill-data">313,400,000 <span class="unit">원</span></td>
+        </tr>
+    </table>
+
+    <div class="section-title">3. 자금 합계 및 지급방식</div>
+    <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+            <th>총 합계 (가+나)</th>
+            <td class="fill-data" style="font-size:18px;">632,400,000 <span class="unit">원</span>
+                <div class="desc-box" style="color:#000">분양가(61,740만) + 발코니 확장비(1,500만) 기준</div>
+            </td>
+        </tr>
+        <tr>
+            <th>계좌이체 등 금액</th>
+            <td class="fill-data">632,400,000 <span class="unit">원</span>
+                <div class="desc-box">현금 지급 없이 전액 계좌이체 방식으로 기재</div>
+        </tr>
+    </table>
+
+    <div class="section-title">4. 입주 계획</div>
+    <table>
+        <tr>
+            <th>입주 형태</th>
+            <td>
+                <div class="check-box checked">V</div> 본인입주 
+                <div class="check-box"></div> 본인 외 가족 입주
+                <div class="check-box"></div> 임대
+            </td>
+        </tr>
+        <tr>
+            <th>입주 예정 시기</th>
+            <td class="fill-data">2030 <span class="unit">년</span> 01 <span class="unit">월</span></td>
+        </tr>
+    </table>
+
+    <div class="footer-info">
+        <div style="margin-bottom: 10px;"><strong><i class="fa-solid fa-triangle-exclamation"></i> 계약 당일 필수 지참 증빙서류</strong></div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div>• 예금잔액증명서 (본인/동거인 합산)</div>
+            <div>• 2024 근로소득원천징수영수증 (부부 모두)</div>
+            <div>• 차용증 사본 (부모님 1억 대여분)</div>
+            <div>• 이자 이체 내역 (통장 내역서)</div>
+            <div>• 가족관계증명서 (상세본)</div>
+            <div>• 금융거래확인서 (신용대출 1,700만)</div>
+        </div>
+        <div style="margin-top: 20px; text-align: center; color: #94a3b8; font-size: 11px;">
+            본 문서는 사용자의 요청에 의해 생성된 기입 가이드이며, 실제 계약의 책임은 본인에게 있습니다.
+        </div>
+    </div>
+</div>
+
+<div class="no-print" style="position: fixed; bottom: 20px; right: 20px;">
+    <button onclick="window.print()" style="padding: 10px 20px; background: #10b981; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">PDF로 저장 / 인쇄</button>
+</div>
+
+</body>
+</html>
